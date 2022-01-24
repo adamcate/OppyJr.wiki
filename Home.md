@@ -16,12 +16,25 @@ The program stores instructions using the type `Action`. Actions are stored as a
 
 `DRIVE_T(0,255,0,-255,1000)` means to smoothly transition motor strength over the course of 1000 milliseconds from 0 to 255 and -255 on the left and right motors respectively. Negative values are interpreted as a reversal of motor direction
 
-# Using the code in your projects
+# Setting up the Queue
 
 The list of actions to execute is stored in the `Queue` class. You can declare it as follows:
 
-`Queue queueName{};`
+`Queue queueName{};
+
+for `Queue` to function properly, you must set up `void loop()` in your execution loop:
+
+`void loop()
+{
+	queue.startFrame();
+	
+	queue.executeAction();
+
+	queue.endFrame();
+}
+`
+
 
 where the curly braces invoke the default (empty) constructor.
 
-This will initialize the queue with `EMPTY()` actions. To execute an action, you must push
+This will initialize the queue with `EMPTY()` actions. To execute an action, you must first add them in code.
