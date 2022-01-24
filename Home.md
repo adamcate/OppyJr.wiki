@@ -1,0 +1,17 @@
+# ** Welcome to the OppyJr wiki!**
+
+This is a short overview of how to take advantage of action queuing when integrating the code into your own project.
+
+# How the code works 
+
+The program stores instructions in the type `Action`. Actions are stored as a struct with an integer ID number and a list of floating point parameters. The ID determines how the action is interpreted during execution.
+
+**Example 1:**
+
+
+`DRIVE(255,255,1000)` means to drive with both left and right motors at full for 1000 milliseconds (1 second).
+
+
+**Example 2:**
+
+`DRIVE_T(0,255,0,-255,1000)` means to smoothly transition motor strength over the course of 1000 milliseconds from 0 to 255 and -255 on the left and right motors respectively
