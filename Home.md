@@ -14,4 +14,4 @@ The program stores instructions in the type `Action`. Actions are stored as a st
 
 **Example 2:**
 
-`DRIVE_T(0,255,0,-255,1000)` means to smoothly transition motor strength over the course of 1000 milliseconds from 0 to 255 and -255 on the left and right motors respectively
+`DRIVE_T(0,255,0,-255,1000)` means to smoothly transition motor strength over the course of 1000 milliseconds from 0 to 255 and -255 on the left and right motors respectively. Negative values are interpreted as a reversal of motor direction
