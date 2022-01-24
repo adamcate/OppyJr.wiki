@@ -20,4 +20,6 @@ The program stores instructions using the type `Action`. Actions are stored as a
 
 The list of actions to execute is stored in the `Queue` class. You can declare it as follows:
 
-`Queue queue{};`
+`Queue queueName{};`
+
+where the curly braces invoke the default (empty) constructor.
