@@ -23,3 +23,5 @@ The list of actions to execute is stored in the `Queue` class. You can declare i
 `Queue queueName{};`
 
 where the curly braces invoke the default (empty) constructor.
+
+This will initialize the queue with `EMPTY()` actions. To execute an action, you must push
