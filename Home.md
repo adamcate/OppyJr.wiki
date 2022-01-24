@@ -20,20 +20,20 @@ The program stores instructions using the type `Action`. Actions are stored as a
 
 The list of actions to execute is stored in the `Queue` class. You can declare it as follows:
 
-`Queue queueName{};
-
-for `Queue` to function properly, you must set up `void loop()` in your execution loop:
-
-`void loop()`
-`{`
-	`queue.startFrame();`
-	
-	`queue.executeAction();`
-
-	`queue.endFrame();`
-`}`
+`Queue queueName{};`
 
 
 where the curly braces invoke the default (empty) constructor.
-
 This will initialize the queue with `EMPTY()` actions. To execute an action, you must first add them in code.
+
+You MUST configure your program loop as follows:
+```
+void loop()
+{
+	queueName.startFrame();
+	
+
+	queueName.endFrame();
+}
+```
+where queueName is the name of your queue. All code must fall in between startFrame and endFrame to maintain timing accuracy.
