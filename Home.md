@@ -15,3 +15,9 @@ The program stores instructions using the type `Action`. Actions are stored as a
 **Example 2:**
 
 `DRIVE_T(0,255,0,-255,1000)` means to smoothly transition motor strength over the course of 1000 milliseconds from 0 to 255 and -255 on the left and right motors respectively. Negative values are interpreted as a reversal of motor direction
+
+# Using the code in your projects
+
+The list of actions to execute is stored in the `Queue` class. You can declare it as follows:
+
+`Queue queue{};`
