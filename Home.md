@@ -36,4 +36,4 @@ void loop()
 	queueName.endFrame();
 }
 ```
-where queueName is the name of your queue. All code must fall in between startFrame and endFrame to maintain timing accuracy.
+where `queueName` is the name of your queue. All code must fall in between startFrame and endFrame to maintain timing accuracy.
