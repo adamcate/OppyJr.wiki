@@ -1,4 +1,4 @@
-# ** Welcome to the OppyJr wiki!**
+# Welcome to the OppyJr wiki!
 
 This is a short overview of how to take advantage of action queuing when integrating the code into your own project.
 
