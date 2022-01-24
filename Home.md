@@ -4,7 +4,7 @@ This is a short overview of how to take advantage of action queuing when integra
 
 # How the code works 
 
-The program stores instructions in the type `Action`. Actions are stored as a struct with an integer ID number and a list of floating point parameters. The ID determines how the action is interpreted during execution.
+The program stores instructions using the type `Action`. Actions are stored as a struct with an integer ID number and a list of floating point parameters. The ID determines how the action is interpreted during execution.
 
 **Example 1:**
 
