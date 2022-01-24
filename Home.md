@@ -24,15 +24,14 @@ The list of actions to execute is stored in the `Queue` class. You can declare i
 
 for `Queue` to function properly, you must set up `void loop()` in your execution loop:
 
-`void loop()
-{
-	queue.startFrame();
+`void loop()`
+`{`
+	`queue.startFrame();`
 	
-	queue.executeAction();
+	`queue.executeAction();`
 
-	queue.endFrame();
-}
-`
+	`queue.endFrame();`
+`}`
 
 
 where the curly braces invoke the default (empty) constructor.
