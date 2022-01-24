@@ -1,8 +1,10 @@
 # Welcome to the OppyJr wiki!
 
-This is a short overview of how to take advantage of action queuing when integrating the code into your own project.
+This is a short overview of how to take advantage of action queuing when integrating the code into your own project. 
 
 # How the code works 
+
+The Queue uses timing functions to control the motors based on frame time accumulation, which does not interrupt program execution like the `delay()` function. This has the advantage of allowing the user to read sensor values, or make decisions even while a timed function is being run. It also allows the user to execute actions sequentially, as well as change and add to the list in real time. 
 
 The program stores instructions using the type `Action`. Actions are stored as a struct with an integer ID number and a list of floating point parameters. The ID determines how the action is interpreted during execution.
 
